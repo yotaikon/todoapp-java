@@ -1,0 +1,116 @@
+.connection-test {
+  background: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.connection-test h2 {
+  color: #495057;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.test-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.test-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+.test-btn:hover:not(:disabled) {
+  background: #0056b3;
+}
+
+.test-btn:disabled {
+  background: #6c757d;
+  cursor: not-allowed;
+}
+
+.loading {
+  text-align: center;
+  color: #6c757d;
+  font-style: italic;
+  margin: 10px 0;
+}
+
+.test-result {
+  background: white;
+  border: 1px solid #dee2e6;
+  border-radius: 5px;
+  padding: 15px;
+  margin: 15px 0;
+}
+
+.test-result h3 {
+  color: #495057;
+  margin-bottom: 10px;
+}
+
+.test-result pre {
+  background: #f8f9fa;
+  padding: 10px;
+  border-radius: 3px;
+  overflow-x: auto;
+  font-size: 12px;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.connection-info {
+  background: white;
+  border: 1px solid #dee2e6;
+  border-radius: 5px;
+  padding: 15px;
+  margin-top: 15px;
+}
+
+.connection-info h3 {
+  color: #495057;
+  margin-bottom: 10px;
+}
+
+.connection-info ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.connection-info li {
+  padding: 5px 0;
+  border-bottom: 1px solid #f1f3f4;
+}
+
+.connection-info li:last-child {
+  border-bottom: none;
+}
+
+.connection-info strong {
+  color: #495057;
+  margin-right: 10px;
+}
+
+@media (max-width: 768px) {
+  .test-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .test-btn {
+    width: 100%;
+    max-width: 200px;
+  }
+}
